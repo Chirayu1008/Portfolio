@@ -26,7 +26,7 @@ window.addEventListener('scroll', () => {
 });
 
 /* ====== TYPEWRITER ====== */
-const words = ["Frontend Developer", "Backend Developer", "Full-Stack Developer", "Java Developer"];
+const words = ["Frontend Developer", "Backend Developer", "Full-Stack Developer", "Java Developer", "AWS Cloud Practitioner"];
 const typeEl   = document.getElementById('typeText');
 const speed    = { type: 100, back: 50, pause: 1500 };
 let wordIndex  = 0;
